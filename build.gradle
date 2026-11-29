@@ -6,6 +6,10 @@ plugins {
 version = '1.0.0'
 group = 'foxyscare'
 base.archivesName = 'foxyscare'
+repositories {
+    maven { url = 'https://maven.terraformersmc.com/releases/' }
+    maven { url = 'https://maven.shedaniel.me/' }
+}
 
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
